@@ -1,6 +1,6 @@
 cask "lowline" do
-  version "0.1.0"
-  sha256 "7aec955f53e6a6df8096ae23eed96060ad7a13abc3dba8088979e8a10f8f21dd"
+  version "0.1.1"
+  sha256 "dd0703c9e170af4b2768faffaaea7943c30b396b4b77e1a37d8cee2eb07615ac"
 
   url "https://github.com/hollarob/lowline/releases/download/v#{version}/Lowline-#{version}.zip"
   name "Lowline"
@@ -26,9 +26,5 @@ cask "lowline" do
     "~/Library/Preferences/io.github.hollarob.lowline.plist",
   ]
 
-  caveats <<~EOS
-    Lowline is not notarised by Apple. macOS blocks the first start: choose
-    "Open Anyway" in System Settings, Privacy & Security.
-    It needs macOS 14.2 or later.
-  EOS
+  caveats "Lowline needs macOS 14.2 or later."
 end
